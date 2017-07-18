@@ -1,5 +1,3 @@
-# Rustland #
-
 (*this page is currently a work in progress*)
 
 Welcome to the Rustland wiki!
