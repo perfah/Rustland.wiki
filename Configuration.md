@@ -15,8 +15,8 @@ mod_key = "Shift"
 meta_view_key = "Tab"
 
 [keyboard.hotkeys]
-T = "/usr/bin/terminator"
-Space-Ctrl = "/usr/bin/dmenu_run"
+Ctrl-T = "/usr/bin/terminator"
+Ctrl-Space = "/usr/bin/dmenu_run"
 
 [layout]
 root_tag = "root"
