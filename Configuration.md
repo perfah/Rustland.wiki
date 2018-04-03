@@ -6,6 +6,7 @@ This file is read in accordance with the [TOML-configuration format](https://git
 ```toml
 [background]
 rgb_color = [25, 25, 25]
+#wallpaper_path = "<path to image>" #Overrides rgb_color and supports file formats: PNG, JPEG, GIF, BMP, ICO, TIFF, Webp, PNM
 
 [keyboard]
 mod_key = "Shift"
