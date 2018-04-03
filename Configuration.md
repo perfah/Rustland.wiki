@@ -1,6 +1,6 @@
-## Customization
+### Customization
 
-Configuring Rustland is as easy as tweaking the parameters in the file:
+Tweaking Rustland is as easy as changing the parameters in the file:
 > ~/.config/rustland/config.toml
 
 This file is read in accordance with the [TOML-configuration format](https://github.com/toml-lang/toml). By default it will look something like this: 
