@@ -1,3 +1,5 @@
+## Customization
+
 Configuring Rustland is as easy as tweaking the parameters in the file:
 > ~/.config/rustland/config.toml
 
@@ -28,3 +30,9 @@ workspaces = ["upper_left", "upper_mid", "upper_right", "mid_left", "mid_mid", "
 w = 640
 h = 480
 ```
+
+### Keyboard layout
+
+In order to override the default keyboard layout you need to set the environmental variable XKB_DEFAULT_LAYOUT. You could for instance use the following for Swedish keyboard layout: 
+
+> XKB_DEFAULT_LAYOUT=se ./rustland 
